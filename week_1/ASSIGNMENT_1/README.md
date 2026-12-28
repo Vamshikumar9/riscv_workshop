@@ -1,4 +1,4 @@
-### ASSGINMENT_1  
+### PRE_ASSESSMENT_1  
     ### DATE:05/12/2026
 
 ### Cross-Compilation and Spike Simulation of a C Program (three_digit_by_two.c) on RISC-V
